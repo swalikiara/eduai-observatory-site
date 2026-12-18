@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EduAI Observatory — Open-source AI evaluation &amp; audit infrastructure for education</title>
+<meta name="description" content="A project proposal by Kiara Swali: independent, open-source, ready-to-use infrastructure that helps schools evaluate AI implementation without presuming it works. Evaluate impact. Never presume it.">
+<meta name="theme-color" content="#0f1214">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<noscript><style>[hidden]{display:block!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="layout">
+
+  <aside class="profile" aria-label="Founder profile">
+    <div class="id">
+      <img class="avatar" src="assets/img/headshot.jpg" width="120" height="120" alt="Headshot of Kiara Swali">
+      <div>
+        <h2 class="name">Kiara Swali</h2>
+        <p class="role">Director of AI Integration</p>
+        <p class="loc">San Antonio, Texas</p>
+      </div>
+    </div>
+
+    <button class="more-toggle" type="button" aria-expanded="false" aria-controls="profile-more">Profile details</button>
+    <div id="profile-more" class="profile-more">
+      <section>
+        <h3>About</h3>
+        <p>19 years at the intersection of education, instructional leadership, entrepreneurship and AI innovation. Building independent evaluation tools for Title I communities.</p>
+      </section>
+      <section>
+        <h3>Education</h3>
+        <ul><li>B.A. Russian Linguistics &amp; Political Science</li><li>ESL &amp; Special Education certified</li></ul>
+      </section>
+      <section>
+        <h3>Experience</h3>
+        <ul><li>Director of AI Integration · Wayside Schools</li><li>Former iCode franchise owner</li><li>Instructional and school leadership</li></ul>
+      </section>
+      <section>
+        <h3>Technical focus</h3>
+        <p>AI development · Evaluation · Stress testing · Impact analytics</p>
+      </section>
+      <section>
+        <h3>Affiliations</h3>
+        <ul><li>Texas AI Policy Council</li><li>Teach For America · Transcend</li><li>SXSW EDU 2027 presenter</li></ul>
+      </section>
+    </div>
+  </aside>
+
+  <main id="main" class="content">
+    <header class="top">
+      <h1>EduAI Observatory</h1>
+      <p class="sub">Open-source AI evaluation &amp; audit infrastructure for education <span class="stage">· project proposal</span></p>
+      <a class="repo" href="#" id="repo-link" hidden>prototype on GitHub ↗</a>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Proposal sections">
+      <button role="tab" id="tab-problem" aria-controls="problem" aria-selected="true" data-tab="problem">The Problem</button>
+      <button role="tab" id="tab-observatory" aria-controls="observatory" aria-selected="false" data-tab="observatory" tabindex="-1">The Observatory</button>
+      <button role="tab" id="tab-roadmap" aria-controls="roadmap" aria-selected="false" data-tab="roadmap" tabindex="-1">Development Roadmap</button>
+      <button role="tab" id="tab-all" aria-controls="panels" aria-selected="false" data-tab="all" tabindex="-1">All</button>
+    </div>
+
+    <div id="panels">
+
+      <!-- ============ THE PROBLEM ============ -->
+      <section id="problem" class="panel" role="tabpanel" aria-labelledby="tab-problem">
+        <article class="card">
+          <h2 class="label">The problem</h2>
+          <p class="big">Schools are adopting AI.<br><span class="g">But how are they measuring its impact?</span></p>
+        </article>
+        <article class="card">
+          <h2 class="label">The proposed solution</h2>
+          <p class="lead">A proposed independent, open-source, ready-to-use evaluation and audit infrastructure that gives <strong class="g">Title I and under-resourced communities</strong> the power to evaluate AI independently of technology vendors.</p>
+          <p class="mid g">Evaluate impact. Never presume it.</p>
+          <p class="body">Outcome-neutral by design: it will report improvement, regression, no measurable change, or insufficient evidence, and state its limits.</p>
+          <p class="mid g">Beyond AI adoption. Measure what changes.</p>
+        </article>
+      </section>
+
+      <!-- ============ THE OBSERVATORY ============ -->
+      <section id="observatory" class="panel" role="tabpanel" aria-labelledby="tab-observatory" hidden>
+        <article class="card">
+          <h2 class="label">How does it work?</h2>
+          <p class="body">Schools bring their goals and data. The Observatory provides open methods, transparent calculations and annual evaluation, processed locally and shared only in aggregate. No research or engineering team required.</p>
+          <ol class="journey" aria-label="Five-stage journey">
+            <li style="--dy:0px"><span class="pin" aria-hidden="true"></span><b>Adopt</b><small>Goals + baseline</small></li>
+            <li style="--dy:6px"><span class="pin" aria-hidden="true"></span><b>Co-design</b><small>Community-set metrics</small></li>
+            <li style="--dy:-8px"><span class="pin" aria-hidden="true"></span><b>Measure</b><small>Open, reproducible formulas</small></li>
+            <li style="--dy:6px"><span class="pin" aria-hidden="true"></span><b>Track</b><small>Local, aggregate data</small></li>
+            <li style="--dy:-2px"><span class="pin" aria-hidden="true"></span><b>Evaluate</b><small>Annual report + limitations</small></li>
+          </ol>
+        </article>
+        <article class="card">
+          <h2 class="label">What does it track?</h2>
+          <ol class="tracks">
+            <li><span class="n">01</span><div><b>Teacher capacity</b><small>Time saved and where it is reinvested</small></div></li>
+            <li><span class="n">02</span><div><b>Academic growth</b><small>Reading and math fluency</small></div></li>
+            <li><span class="n">03</span><div><b>Student agency</b><small>Voice, choice and quality of AI interactions, defined with students and educators</small></div></li>
+            <li><span class="n">04</span><div><b>Annual impact</b><small>Improvement, regression, no measurable change, or insufficient evidence</small></div></li>
+          </ol>
+        </article>
+      </section>
+
+      <!-- ============ DEVELOPMENT ROADMAP ============ -->
+      <section id="roadmap" class="panel grid2" role="tabpanel" aria-labelledby="tab-roadmap" hidden>
+        <article class="card">
+          <h2 class="label g">Technical Architecture</h2>
+          <ul class="plain">
+            <li>React + TypeScript: school-facing dashboard</li>
+            <li>Python + FastAPI: open calculation and reporting engine</li>
+            <li>PostgreSQL: longitudinal metrics, stored locally</li>
+            <li>Privacy-first: local processing, aggregate-only data, CSV ingestion, configurable indicators</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="label g">Research &amp; Validation</h2>
+          <ul class="plain">
+            <li>Translate published research into transparent, reproducible formulas.</li>
+            <li>Validate with synthetic data of known effects, plus unit and reproducibility tests.</li>
+            <li>Document limitations. No unsupported causal claims.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="label g">Fellowship Roadmap &amp; Deliverables</h2>
+          <ul class="plain phases">
+            <li>Phase 1 — Research, metric design &amp; community co-design</li>
+            <li>Phase 2 — Build the working core</li>
+            <li>Phase 3 — Validate, pilot &amp; refine</li>
+            <li>Phase 4 — Open-source release, documentation &amp; implementation guide</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="label g">Beyond the Fellowship</h2>
+          <ul class="plain">
+            <li>Expand access across Title I communities.</li>
+            <li>Community-governed, reusable metric modules.</li>
+            <li>A sustainable, independently maintained open-source tool.</li>
+          </ul>
+        </article>
+      </section>
+
+    </div>
+  </main>
+</div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
